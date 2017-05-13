@@ -17,3 +17,6 @@ make install
 Add the following line to your php.ini:
 
 `extension=gmagick.so`
+
+# Updating of views
+If the views do not update, delete the folder uploads/tmp/*. The caching will prevent the views from updating.
